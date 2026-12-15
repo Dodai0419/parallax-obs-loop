@@ -1,0 +1,13 @@
+{
+  "name": "parallax-obs-loop",
+  "owner": {
+    "name": "Dodai0419"
+  },
+  "plugins": [
+    {
+      "name": "parallax-obs-loop",
+      "source": "./",
+      "description": "Turn layered PNG art into an offline animated OBS browser source and a preview loop."
+    }
+  ]
+}

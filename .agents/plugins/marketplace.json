@@ -1,0 +1,13 @@
+{
+  "name": "parallax-obs-loop",
+  "plugins": [
+    {
+      "name": "parallax-obs-loop",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "category": "Coding"
+    }
+  ]
+}
