@@ -1,5 +1,7 @@
 <div align="center">
 
+[![CI](https://github.com/Dodai0419/parallax-obs-loop/actions/workflows/ci.yml/badge.svg)](https://github.com/Dodai0419/parallax-obs-loop/actions/workflows/ci.yml)
+
 # parallax-obs-loop
 
 **Turn layered PNG art into an offline animated OBS browser source and a preview loop.**
